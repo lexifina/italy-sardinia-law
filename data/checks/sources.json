@@ -1,0 +1,33 @@
+{
+ "sources": [
+  {
+   "id": "sardegna-leggi",
+   "kind": "legislation",
+   "name": {
+    "en": "Banca dati giuridica (Regione Autonoma della Sardegna)",
+    "it": "Banca dati giuridica (Regione Autonoma della Sardegna)"
+   },
+   "url": "https://leggiregionali.regione.sardegna.it/",
+   "reads": {
+    "en": "the catalogue of the regional laws (14 pages), and one PDF each of the laws new or changed in it and of a thirtieth of the laws a day",
+    "it": "il catalogo delle leggi regionali (14 pagine) e un PDF ciascuna delle leggi nuove o modificate nel catalogo e di un trentesimo delle leggi ogni giorno"
+   },
+   "folders": [
+    "lr-<year>-<number>/"
+   ],
+   "schedule": "daily",
+   "state": "watched",
+   "corpora": [
+    "italy/sardinia/acts"
+   ],
+   "interval": 3.2,
+   "allow": [
+    "lr-"
+   ],
+   "note": {
+    "en": "the laws repealed in full and those the builder's readers cannot confirm stay out, as in the build; no second official route reads the texts (the BURAS viewer's /api is closed by its robots.txt), so the audit is the builder's independent second reader on a fresh download",
+    "it": "le leggi abrogate per intero e quelle che i lettori del costruttore non confermano restano fuori, come nella costruzione; nessuna seconda via ufficiale legge i testi (l'/api del visualizzatore del BURAS è escluso dal suo robots.txt), quindi la verifica è il secondo lettore indipendente del costruttore su un nuovo scaricamento"
+   }
+  }
+ ]
+}

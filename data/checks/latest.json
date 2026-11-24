@@ -1,0 +1,116 @@
+{
+ "generated": "2026-11-24T00:41:58Z",
+ "latest": {
+  "sardegna-leggi|italy/sardinia/acts": {
+   "attempt": 1,
+   "audit": {
+    "match_neither": 0,
+    "match_new": 5,
+    "match_old": 0,
+    "method": "no second official route reads these texts (BURAS: robots.txt disallows the viewer's /api; the database's rendering service answers 404), so each law's PDF is downloaded again and read by the builder's independent second reader (pypdf: the letters and digits of the body text equal those of main's files, and each line of main's files is found in order, in at most 4 pieces)",
+    "rows": [
+     {
+      "id": "lr-1981-010",
+      "published": true,
+      "read": "https://leggiregionali.regione.sardegna.it/regional-laws/front-office/e4226dd0-2f79-4afa-90c9-88d3d86f19a0/files/pdf",
+      "verdict": "match_new"
+     },
+     {
+      "id": "lr-1981-012",
+      "published": true,
+      "read": "https://leggiregionali.regione.sardegna.it/regional-laws/front-office/1db22c3c-886a-4d6c-8b91-0621ae62492a/files/pdf",
+      "verdict": "match_new"
+     },
+     {
+      "id": "lr-1981-014",
+      "published": true,
+      "read": "https://leggiregionali.regione.sardegna.it/regional-laws/front-office/56f6a5dc-c030-4f61-8d93-1ffc8b4b7c6d/files/pdf",
+      "verdict": "match_new"
+     },
+     {
+      "id": "lr-1984-037",
+      "published": true,
+      "read": "https://leggiregionali.regione.sardegna.it/regional-laws/front-office/62893929-519b-457d-99f9-098d10c4cc2a/files/pdf",
+      "verdict": "match_new"
+     },
+     {
+      "id": "lr-1986-011",
+      "published": true,
+      "read": "https://leggiregionali.regione.sardegna.it/regional-laws/front-office/d5a34ab6-0f87-4454-9824-9047e3e89289/files/pdf",
+      "verdict": "match_new"
+     }
+    ],
+    "sampled": 5,
+    "unread": 0
+   },
+   "census": {
+    "checked": 72,
+    "current": 1930,
+    "gone": 1,
+    "held": 1938,
+    "newest_at_source": "2026-10-16",
+    "newest_in_repo": "2026-10-16",
+    "pending": 7,
+    "repo": "italy-sardinia-law",
+    "source_in_scope": 2056
+   },
+   "check_id": "it-sardegna-leggi-20261124T003530Z",
+   "commits": {
+    "count": 7,
+    "from": "ed7861be0ebc267042c1d09e6c98fd8306bfca15",
+    "to": "babae2cacb693780f98bd2f21cfe14485228a311"
+   },
+   "corpus": "italy/sardinia/acts",
+   "error": null,
+   "finished": "2026-11-24T00:41:57Z",
+   "flags": [],
+   "gap": 119,
+   "note": "first check: the baseline (nothing to compare with); catalogue 2607 laws (2321 AKN, 286 XML/SGML), 1938 held; 16 read and repealed in full and 535 the builder left out at the build (repealed in full or no article heading; inferred from the build, each read again in the 30-day sweep) are outside the repository's scope; read today: 72 held laws, 23 not held; 8 held laws re-issued under a new id",
+   "outcome": "changed",
+   "published": {
+    "added": [],
+    "changed": [
+     "lr-1981-010",
+     "lr-1981-012",
+     "lr-1981-014",
+     "lr-1984-037",
+     "lr-1986-011",
+     "lr-1987-031",
+     "lr-2024-024"
+    ],
+    "removed": []
+   },
+   "requests": 114,
+   "runner": "lawwatch italy (92c4e33d60)",
+   "schema": "lexifina-check/1",
+   "seen": {
+    "added": [],
+    "changed": [],
+    "removed": []
+   },
+   "snapshot": null,
+   "source": "sardegna-leggi",
+   "started": "2026-11-24T00:35:30Z",
+   "unexplained": 0,
+   "update": {
+    "commits": 7,
+    "failed": 0,
+    "later": 0,
+    "new": 0,
+    "same": 0,
+    "versions": 7
+   },
+   "verify": {
+    "cycle_days": 30,
+    "examples": [],
+    "explained": 1,
+    "held": 1938,
+    "method": "each law's PDF read in the check (today's thirtieth of the held laws, and every law re-issued or changed in the catalogue): the bytes the version held was read from mean the same text; other bytes parsed by the builder's own reader (it_sardinia.py, PyMuPDF 2.0) and compared with the record and main's files; laws published by this check counted as compared (gate: their folders as the builder's append wrote them)",
+    "ok": true,
+    "versions_checked": 72,
+    "versions_differ": 0
+   }
+  }
+ },
+ "schema": "lexifina-check/1"
+}
